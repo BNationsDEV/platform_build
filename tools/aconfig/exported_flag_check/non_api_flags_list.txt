@@ -104,6 +104,7 @@ android.os.adpf_graphics_pipeline
 android.os.allow_thermal_hal_skin_forecast
 android.os.android_os_build_vanilla_ice_cream
 android.os.battery_saver_supported_check_api
+android.os.is_dev_build
 android.os.network_time_uses_shared_memory
 android.os.profiling.persist_queue
 android.os.profiling.redaction_enabled
